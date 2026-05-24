@@ -1,0 +1,75 @@
+:root {
+  --bg: #080f0b;
+  --surface: #0d1810;
+  --surface-2: #111f15;
+  --border: #1a2e20;
+  --border-bright: #243d2c;
+  --accent: #10b981;
+  --accent-dim: #065f46;
+  --accent-glow: rgba(16, 185, 129, 0.22);
+  --accent-text: #34d399;
+  --red: #ef4444;
+  --red-dim: #991b1b;
+  --green: #34d399;
+  --text-primary: #e8f5ee;
+  --text-secondary: #6b9a7a;
+  --text-dim: #3d5e48;
+  --font-display: 'Bebas Neue', sans-serif;
+  --font-body: 'DM Sans', sans-serif;
+  --radius: 16px;
+  --radius-sm: 8px;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body { height: 100%; }
+
+body {
+  background-color: var(--bg);
+  color: var(--text-primary);
+  font-family: var(--font-body);
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
+
+#root { min-height: 100vh; }
+
+button { font-family: var(--font-body); cursor: pointer; border: none; outline: none; transition: all 0.15s ease; }
+button:active { transform: scale(0.96); }
+input { font-family: var(--font-body); outline: none; }
+
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb { background: var(--border-bright); border-radius: 4px; }
+
+/* Shared Card */
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.75rem 1.5rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--accent), transparent);
+  opacity: 0.7;
+}
+
+.card-label {
+  font-size: 0.6rem;
+  letter-spacing: 0.3em;
+  color: var(--text-dim);
+  font-weight: 500;
+  text-align: center;
+  margin-bottom: -0.5rem;
+}

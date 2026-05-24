@@ -1,0 +1,68 @@
+.controls {
+  display: flex;
+  gap: 0.75rem;
+  justify-content: center;
+  margin-top: 0.5rem;
+}
+
+.ctrl-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.75rem 1.75rem;
+  border-radius: 100px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  transition: all 0.15s ease;
+}
+
+.ctrl-btn:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+  transform: none !important;
+}
+
+.ctrl-primary {
+  min-width: 130px;
+  justify-content: center;
+}
+
+.ctrl-start {
+  background: var(--accent);
+  color: #041a0b;
+  box-shadow: 0 4px 20px rgba(16, 185, 129, 0.3);
+}
+
+.ctrl-start:hover:not(:disabled) {
+  background: var(--accent-text);
+  box-shadow: 0 6px 28px rgba(16, 185, 129, 0.45);
+  transform: translateY(-1px);
+}
+
+.ctrl-pause {
+  background: var(--surface-2);
+  border: 1px solid var(--border-bright);
+  color: var(--text-primary);
+}
+
+.ctrl-pause:hover {
+  background: var(--border);
+}
+
+.ctrl-secondary {
+  background: transparent;
+  border: 1px solid var(--border);
+  color: var(--text-secondary);
+  padding: 0.75rem 1.25rem;
+}
+
+.ctrl-secondary:hover:not(:disabled) {
+  border-color: var(--border-bright);
+  color: var(--text-primary);
+  background: var(--surface-2);
+}
+
+.ctrl-icon {
+  font-size: 0.8rem;
+}
