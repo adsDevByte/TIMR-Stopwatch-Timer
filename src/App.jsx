@@ -12,7 +12,7 @@ export default function App() {
       <header className="header">
         <div className="logo">
           <span className="logo-icon">⏱</span>
-          <span className="logo-text">CHRONOS</span>
+          <span className="logo-text">TIMR</span>
         </div>
         <p className="logo-sub">Precision Time Control</p>
       </header>
